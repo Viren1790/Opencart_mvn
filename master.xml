@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suitee">
+<!--                                                   
+  <test name="Test">
+  
+  <parameter name="browser" value="edge"></parameter>
+    <classes>
+      <class name="testCases.TC_Login"/>
+       <class name="testCases.Logintest"/>
+    </classes>
+    
+       
+  </test>  -->
+  <!-- <listeners>                                                      
+    <listener class-name="utilities.TestListener"/>                                   
+</listeners>-->
+  <test name="test2">
+  
+    <parameter name="browser" value="chrome"></parameter>
+    
+    
+    
+    <classes>
+    
+  <!-- <class name="testCases.TC_Logintest"/>  
+        <class name="testCases.TC_Registration"/> 
+         <class name="testCases.TC003_login_DDT"/> -->
+        <class name="testCases.TC04_Wishlistpage"/>
+    </classes>
+ 
+</test>
+</suite>                                                                                                                                                                                                                                                                                                                                                                          

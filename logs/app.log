@@ -1,0 +1,652 @@
+2026-04-12 01:05:27,920 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 01:05:31,901 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 01:08:32,429 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 01:08:36,235 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:16:43,819 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:16:47,782 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:17:58,036 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:18:01,713 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:19:37,158 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:19:40,767 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:19:47,643 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:19:51,220 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:20:19,770 [TestNG-tests-1] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:20:20,634 [TestNG-tests-2] INFO  testCases.TC_Login - Starting login test
+2026-04-12 17:20:24,064 [TestNG-tests-1] INFO  testCases.TC_Login - Filling registration form
+2026-04-12 17:20:24,848 [TestNG-tests-2] INFO  testCases.TC_Login - Filling registration form
+2026-04-13 01:07:37,127 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-13 01:07:41,000 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-13 01:07:48,372 [main] INFO  testCases.Logintest - ***** Starting Login Test *****
+2026-04-13 01:07:48,846 [main] INFO  testCases.Logintest - Clicked on Login option
+2026-04-13 01:07:49,217 [main] INFO  testCases.Logintest - Entered Email & Password
+2026-04-13 01:07:50,273 [main] ERROR testCases.Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: MicrosoftEdge=147.0.3912.60)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [4e64f2bf3cb9530f8f4deb554f02229e, findElement {using=xpath, value=//h2[normalize-space()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.60, fedcm:accounts: true, goog:processID: 6888, ms:edgeOptions: {debuggerAddress: localhost:52341}, msedge: {msedgedriverVersion: 147.0.3912.60 (edc5c90193d3..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52341/devtoo..., se:cdpVersion: 147.0.3912.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4e64f2bf3cb9530f8f4deb554f02229e
+2026-04-13 01:07:56,603 [main] INFO  testCases.TC_Login - Starting login test
+2026-04-13 01:08:00,253 [main] INFO  testCases.TC_Login - Filling registration form
+2026-04-13 01:08:07,561 [main] INFO  testCases.Logintest - ***** Starting Login Test *****
+2026-04-13 01:08:08,019 [main] INFO  testCases.Logintest - Clicked on Login option
+2026-04-13 01:08:08,460 [main] INFO  testCases.Logintest - Entered Email & Password
+2026-04-13 01:08:09,349 [main] ERROR testCases.Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0cccbbd46434ae6ee610627fc095bc31, findElement {using=xpath, value=//h2[normalize-space()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65116}, goog:processID: 7172, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65116/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0cccbbd46434ae6ee610627fc095bc31
+2026-04-13 01:13:48,170 [main] INFO  testCases.TC_Logintest - ***** Starting Login Test *****
+2026-04-13 01:13:48,706 [main] INFO  testCases.TC_Logintest - Clicked on Login option
+2026-04-13 01:13:49,076 [main] INFO  testCases.TC_Logintest - Entered Email & Password
+2026-04-13 01:13:50,623 [main] ERROR testCases.TC_Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [47c98fcdda9767bf7de22b22c8efc9bb, findElement {value=//h2[normalize-space()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61085}, goog:processID: 2940, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61085/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 47c98fcdda9767bf7de22b22c8efc9bb
+2026-04-13 01:13:56,058 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-13 01:14:00,170 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-13 01:14:57,892 [main] INFO  testCases.TC_Logintest - ***** Starting Login Test *****
+2026-04-13 01:14:58,450 [main] INFO  testCases.TC_Logintest - Clicked on Login option
+2026-04-13 01:14:58,787 [main] INFO  testCases.TC_Logintest - Entered Email & Password
+2026-04-13 01:14:59,868 [main] ERROR testCases.TC_Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [244cdaee5f5888ace716e86bf0de52d8, findElement {using=xpath, value=//h2[normalize-space()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51732}, goog:processID: 20748, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51732/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 244cdaee5f5888ace716e86bf0de52d8
+2026-04-13 01:15:06,224 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-13 01:15:09,838 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-13 01:16:59,656 [main] INFO  testCases.TC_Logintest - ***** Starting Login Test *****
+2026-04-13 01:17:00,385 [main] INFO  testCases.TC_Logintest - Clicked on Login option
+2026-04-13 01:17:00,789 [main] INFO  testCases.TC_Logintest - Entered Email & Password
+2026-04-13 01:17:01,963 [main] ERROR testCases.TC_Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e9303065f407e52f8c218c893031a44d, findElement {using=xpath, value=//h2[normalize-space()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59402}, goog:processID: 21744, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59402/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e9303065f407e52f8c218c893031a44d
+2026-04-13 01:17:07,800 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-13 01:17:11,606 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-13 01:19:53,382 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 01:20:03,027 [main] INFO  testCases.TC_Logintest - ***** Starting Login Test *****
+2026-04-13 01:20:04,515 [main] INFO  testCases.TC_Logintest - Clicked on Login option
+2026-04-13 01:20:04,856 [main] INFO  testCases.TC_Logintest - Entered Email & Password
+2026-04-13 01:20:10,940 [main] ERROR testCases.TC_Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [35bfcd6d678a31dc24e2267b6fe7f38b, findElement {value=//h2[normalize-space()='My Account'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60578}, goog:processID: 11876, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60578/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 35bfcd6d678a31dc24e2267b6fe7f38b
+2026-04-13 01:20:17,416 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-13 01:20:21,153 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-13 16:16:51,879 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:17:31,505 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:19:09,660 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:21:25,645 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:24:15,799 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:29:22,646 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:33:49,978 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:38:35,645 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:43:38,854 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:43:48,137 [main] INFO  testCases.TC_Logintest - ***** Starting Login Test *****
+2026-04-13 16:43:49,096 [main] INFO  testCases.TC_Logintest - Clicked on Login option
+2026-04-13 16:43:49,946 [main] INFO  testCases.TC_Logintest - Entered Email & Password
+2026-04-13 16:43:50,945 [main] ERROR testCases.TC_Logintest - Error during login test: no such element: Unable to locate element: {"method":"xpath","selector":"//h2[normalize-space()='My Account']"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3486fe1315bd4de861ec4a0a18c6b29e, findElement {using=xpath, value=//h2[normalize-space()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50830}, goog:processID: 17328, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50830/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3486fe1315bd4de861ec4a0a18c6b29e
+2026-04-13 16:44:01,773 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-13 16:44:05,588 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-13 16:48:35,579 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 16:53:57,499 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 23:18:11,436 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 23:19:19,422 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 23:19:28,333 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:19:30,266 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:19:30,418 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:19:41,395 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 23:19:48,996 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:19:50,732 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:19:50,835 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:20:46,630 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\testng.xml
+
+2026-04-13 23:20:54,804 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:20:57,411 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-13 23:20:57,516 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-16 23:51:37,336 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-16 23:52:45,194 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-16 23:53:28,603 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-16 23:54:48,755 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-16 23:55:12,086 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-16 23:55:33,274 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:00:44,342 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:01:04,630 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:01:14,317 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:01:15,814 [main] INFO  testCases.TC_Registration - Registration form filled successfully with email: zqqrc45um7@example.com
+2026-04-17 00:03:26,204 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:03:53,900 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:03:57,894 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:03:59,995 [main] INFO  testCases.TC_Registration - Registration form filled successfully with email: iq0581tpt3@gmail.com
+2026-04-17 00:06:01,334 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:06:18,826 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:06:24,059 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:06:25,301 [main] INFO  testCases.TC_Registration - Registration form filled successfully with email: esp2l34c8t@gmail.com
+2026-04-17 00:07:28,740 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:07:45,945 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:07:50,564 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:07:53,269 [main] INFO  testCases.TC_Registration - Registration form filled successfully with email: c2cfqgdp8z@gmail.com
+2026-04-17 00:08:18,411 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:08:49,883 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:08:54,043 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:08:56,270 [main] INFO  testCases.TC_Registration - Registration form filled successfully with email: lbxom6gquu@gmail.com
+2026-04-17 00:11:15,437 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\groups.xml
+
+2026-04-17 00:11:33,052 [main] INFO  testCases.TC_Registration - Starting login test
+2026-04-17 00:11:36,947 [main] INFO  testCases.TC_Registration - Filling registration form
+2026-04-17 00:11:41,850 [main] ERROR testCases.TC_Registration - Error during filling registration form: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='input-email']"}
+  (Session info: chrome=147.0.7727.56)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [67de513cd91d0ee7d4dcaaa086c3d2b6, findElement {value=//input[@id='input-email'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.56, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59485}, goog:processID: 19056, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59485/devtoo..., se:cdpVersion: 147.0.7727.56, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 67de513cd91d0ee7d4dcaaa086c3d2b6
+2026-04-21 11:46:12,508 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 11:46:43,263 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 11:46:47,342 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 11:46:47,499 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 11:50:11,153 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 11:50:22,127 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 11:50:28,362 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 11:50:28,781 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:01:09,237 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:01:21,042 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:01:25,800 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:01:26,215 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:02:24,309 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:02:46,163 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:03:27,282 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:03:38,617 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-21 12:03:39,916 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-21 12:03:45,965 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-21 12:03:46,025 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-21 12:04:11,235 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:04:14,912 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:04:15,309 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:13:05,291 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:13:59,029 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:16:30,728 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:18:00,695 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:18:12,525 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-21 12:18:24,800 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-21 12:18:24,930 [main] ERROR testCases.TC_Registration - Error during registration test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='input-firstname']"}
+  (Session info: chrome=147.0.7727.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ccb3e82fa30c9bfde5a46747c847d246, findElement {using=xpath, value=//input[@id='input-firstname']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.101, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57454}, goog:processID: 1732, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57454/devtoo..., se:cdpVersion: 147.0.7727.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ccb3e82fa30c9bfde5a46747c847d246
+2026-04-21 12:18:47,049 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:18:50,062 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:19:00,730 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:29:08,437 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:29:22,265 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-21 12:29:24,554 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-21 12:29:27,650 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-21 12:29:27,721 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-21 12:33:28,793 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:33:40,623 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-21 12:33:42,922 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-21 12:33:46,040 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-21 12:33:46,153 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-21 12:39:36,213 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-21 12:40:18,613 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-21 12:40:20,246 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-21 12:40:26,269 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-21 12:40:26,384 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-21 12:40:48,499 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:40:55,019 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-21 12:40:58,918 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-23 11:48:58,476 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-23 11:48:58,607 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-23 11:49:15,295 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-23 11:49:21,415 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-23 11:49:24,811 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-23 11:49:24,952 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-23 11:49:29,529 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-23 11:49:44,954 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-23 11:49:54,383 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-23 11:49:59,012 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-25 23:49:48,313 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-25 23:50:30,999 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-25 23:51:11,030 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-25 23:52:51,291 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-25 23:53:35,018 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-25 23:54:17,004 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-25 23:54:25,051 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-25 23:57:30,105 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:18:13,883 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:21:17,365 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:40:22,121 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:43:35,282 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:44:40,142 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 00:44:40,512 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:45:06,349 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 00:45:06,714 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:47:46,021 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:48:11,548 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:50:07,356 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 00:50:07,653 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:50:55,571 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 00:50:55,925 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 00:53:10,144 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:53:59,385 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 00:57:58,160 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 00:57:58,287 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 01:01:04,211 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 01:01:49,625 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 01:01:49,918 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 01:01:53,739 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 01:01:54,239 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 01:22:21,630 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 01:22:21,721 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 01:25:23,635 [main] INFO  testCases.TC003_login_DDT - Running on GRID
+2026-04-26 01:25:29,765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 01:25:29,844 [main] INFO  testCases.TC_Registration - Running on GRID
+2026-04-26 01:27:51,295 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 01:27:51,404 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 01:28:04,751 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 01:28:08,429 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 01:28:10,738 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 01:28:10,803 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 01:28:19,534 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 01:28:29,144 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 01:28:34,882 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 01:28:40,854 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 01:28:46,569 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 01:28:50,649 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 01:29:03,417 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 01:29:07,524 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:18:24,235 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:18:24,336 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 18:18:32,351 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 18:18:33,485 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 18:18:36,326 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 18:18:36,375 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 18:18:37,079 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 18:18:42,034 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:18:49,029 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:18:53,570 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:18:58,008 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:19:01,588 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:26:15,461 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:26:15,541 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 18:26:22,638 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 18:26:23,746 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 18:26:26,748 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 18:26:26,801 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 18:26:27,425 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 18:26:32,306 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:26:38,466 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:26:41,572 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:26:46,220 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:26:49,557 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:26:50,898 [main] INFO  testCases.TC04_Wishlistpage - wishlist page is not showing
+2026-04-26 18:30:55,333 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:30:55,431 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 18:31:02,295 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 18:31:03,437 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 18:31:06,011 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 18:31:06,064 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 18:31:06,798 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 18:31:11,569 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:31:28,252 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:31:32,221 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:31:38,173 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:31:41,489 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:31:43,298 [main] INFO  testCases.TC04_Wishlistpage - wishlist page is not showing
+2026-04-26 18:35:37,735 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:35:37,922 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 18:35:45,614 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 18:35:47,445 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 18:35:51,904 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 18:35:52,009 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 18:35:53,322 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 18:36:01,515 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:36:10,787 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:36:21,082 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 18:36:25,943 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:37:17,226 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:37:17,311 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:37:23,551 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:39:41,512 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:39:41,578 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:39:47,719 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 18:43:00,565 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:43:00,630 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:43:07,358 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 18:44:42,737 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:44:42,793 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:44:50,531 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 18:46:03,616 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:46:03,753 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:46:17,698 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 18:53:58,843 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:53:58,998 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:54:08,938 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:58:26,952 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:58:27,017 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:58:34,575 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 18:59:02,808 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 18:59:02,870 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 18:59:10,598 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 19:01:03,228 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:01:03,309 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:01:09,721 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 19:01:11,298 [main] INFO  testCases.TC04_Wishlistpage - Clicked   wishlist test
+2026-04-26 19:01:11,298 [main] INFO  testCases.TC04_Wishlistpage - Now login wishlist test
+2026-04-26 19:02:04,330 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:02:04,403 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 19:02:10,291 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 19:02:11,531 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 19:02:15,376 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 19:02:15,455 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 19:02:16,608 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 19:02:22,046 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:02:29,409 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:02:33,551 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:02:37,533 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:02:40,742 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 19:02:41,845 [main] INFO  testCases.TC04_Wishlistpage - Clicked   wishlist test
+2026-04-26 19:02:41,845 [main] INFO  testCases.TC04_Wishlistpage - Now login wishlist test
+2026-04-26 19:05:33,721 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:05:33,866 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:06:14,009 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 19:06:15,537 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:06:16,453 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:06:17,905 [main] INFO  testCases.TC04_Wishlistpage - Clicked   wishlist test
+2026-04-26 19:06:17,908 [main] INFO  testCases.TC04_Wishlistpage - Now login wishlist test
+2026-04-26 19:06:30,036 [main] INFO  testCases.TC04_Wishlistpage - Started  wishlist test
+2026-04-26 19:06:31,298 [main] INFO  testCases.TC04_Wishlistpage - Clicked   wishlist test
+2026-04-26 19:06:31,298 [main] INFO  testCases.TC04_Wishlistpage - Now login wishlist test
+2026-04-26 19:11:47,980 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:11:48,053 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:11:56,129 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:15:01,778 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:15:01,858 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:15:08,820 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:16:20,344 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:16:20,413 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:16:26,329 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:18:29,471 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,479 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-04-26 19:18:29,482 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,483 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,486 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,487 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,489 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,539 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 36 ms.
+2026-04-26 19:18:29,557 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 16 ms.
+2026-04-26 19:18:29,559 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,559 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,560 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,560 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,561 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,561 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,565 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,565 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,568 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,568 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,581 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,582 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,582 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,587 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2026-04-26 19:18:29,592 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,593 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,595 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-04-26 19:18:29,596 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-04-26 19:18:29,618 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1141768957\testng-customsuite.xml
+
+2026-04-26 19:18:29,736 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 22 ms.
+2026-04-26 19:18:30,594 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2c7d121c: 183 ms
+2026-04-26 19:18:30,647 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@48c35007: 53 ms
+2026-04-26 19:18:30,703 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7a7471ce: 56 ms
+2026-04-26 19:18:30,721 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@21005f6c: 17 ms
+2026-04-26 19:18:30,753 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@61526469: 32 ms
+2026-04-26 19:18:30,753 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@274872f8: 0 ms
+2026-04-26 19:21:58,741 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:21:58,827 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:22:06,117 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:22:22,133 [main] INFO  testCases.TC04_Wishlistpage - Wishlist page verified
+2026-04-26 19:27:08,314 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:27:08,399 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:27:16,014 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:28:30,022 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:28:30,115 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:28:36,048 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:33:09,454 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:33:09,639 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:33:25,260 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:36:06,902 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:36:06,974 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:36:16,903 [main] INFO  testCases.TC04_Wishlistpage - Started wishlist test
+2026-04-26 19:42:08,324 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:42:08,400 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:44:03,369 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:44:03,563 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 19:45:01,687 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:45:01,765 [main] INFO  testCases.TC_Logintest - Running on LOCAL
+2026-04-26 19:45:08,112 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 19:45:11,605 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 19:45:14,256 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 19:45:17,200 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 19:45:17,269 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 19:45:17,889 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 19:45:25,646 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:45:33,015 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:45:37,268 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:48:59,931 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:49:00,073 [main] INFO  testCases.TC_Registration - Running on LOCAL
+2026-04-26 19:49:08,103 [main] INFO  testCases.TC_Registration - Starting registration test
+2026-04-26 19:49:09,852 [main] INFO  testCases.TC_Registration - Navigated to registration page
+2026-04-26 19:49:15,008 [main] INFO  testCases.TC_Registration - Registration form submitted
+2026-04-26 19:49:15,085 [main] INFO  testCases.TC_Registration - Test Passed
+2026-04-26 19:49:16,514 [main] INFO  testCases.TC003_login_DDT - Running on LOCAL
+2026-04-26 19:49:24,165 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:49:31,200 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:49:36,091 [main] INFO  testCases.TC003_login_DDT - ***** Starting Login Test *****
+2026-04-26 19:58:36,950 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 19:58:37,106 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 20:00:03,532 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\ADMIN\automation-workspace\Opencart_mvn\master.xml
+
+2026-04-26 20:00:03,613 [main] INFO  testCases.TC04_Wishlistpage - Running on LOCAL
+2026-04-26 20:00:15,655 [main] INFO  testCases.TC04_Wishlistpage - Wishlist page verified

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-26T20:00:03 IST" name="Suitee" finished-at="2026-04-26T20:00:21 IST" duration-ms="17971">
+    <groups>
+      <group name="sanity">
+        <method signature="TC04_Wishlistpage.wishlisttest()[pri:0, instance:testCases.TC04_Wishlistpage@710b18a6]" name="wishlisttest" class="testCases.TC04_Wishlistpage"/>
+      </group> <!-- sanity -->
+      <group name="master">
+        <method signature="TC04_Wishlistpage.wishlisttest()[pri:0, instance:testCases.TC04_Wishlistpage@710b18a6]" name="wishlisttest" class="testCases.TC04_Wishlistpage"/>
+      </group> <!-- master -->
+    </groups>
+    <test started-at="2026-04-26T20:00:03 IST" name="test2" finished-at="2026-04-26T20:00:21 IST" duration-ms="17971">
+      <class name="testCases.TC04_Wishlistpage">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testCases.TC04_Wishlistpage@710b18a6]" started-at="2026-04-26T20:00:03 IST" name="setup" finished-at="2026-04-26T20:00:10 IST" duration-ms="7332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="wishlisttest()[pri:0, instance:testCases.TC04_Wishlistpage@710b18a6]" started-at="2026-04-26T20:00:10 IST" name="wishlisttest" finished-at="2026-04-26T20:00:20 IST" duration-ms="9709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wishlisttest -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC04_Wishlistpage@710b18a6]" started-at="2026-04-26T20:00:20 IST" name="teardown" finished-at="2026-04-26T20:00:21 IST" duration-ms="818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC04_Wishlistpage -->
+    </test> <!-- test2 -->
+  </suite> <!-- Suitee -->
+</testng-results>
